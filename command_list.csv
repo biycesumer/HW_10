@@ -1,0 +1,16 @@
+  120  touch develop_test.txt\n
+  121  ls
+  122  git add .
+  123  git commit -m "Add develop_test.txt file"\n
+  124  echo "Değişiklik satırı" >> develop_test.txt\n
+  125  cat develop_test.txt\n
+  126  git status
+  127  git commit -m "hw10-görev3"\n
+  128  git brach
+  129  git branch
+  130  git checkout main
+  131  git checkout master
+  132  git merge develop
+  133  git log
+  134  ls
+  135  git status
